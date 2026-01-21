@@ -1,0 +1,11 @@
+
+git config --global user.name "Vraj-23"
+git config --global user.email "vraj.2402683101@vcet.edu.in"
+git init  
+git status
+git add .
+git commit -m "first commit"
+git remote add origin https://github.com/Vraj-23/prac.git
+ git push
+git branch -m master main
+git push -u origin main
