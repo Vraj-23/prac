@@ -1,0 +1,111 @@
+:root {
+    --primary-light: #b4b4b4;
+    --primary-dark: #282b27;
+    --black: #000000;
+    --white: #efefef;
+}
+
+
+
+body {
+    margin: 0;
+    color: var(--black);
+    background-color: var(--white);
+}
+
+#header {
+    background-color: var(--primary-light);
+}
+
+nav {
+    background-color: var(--primary-dark);
+}
+
+.logo h1 {
+    color: var(--white);
+}
+
+.nav-links a {
+    color: var(--white);
+}
+
+.header-content {
+    color: var(--white);
+}
+
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: "Jost", sans-serif;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+.header {
+width: 100vw;
+min-width:100vh;
+background-image: url("./img/vcet-home.jpg");
+background-size: cover;
+
+}
+
+.container {
+display: flex;
+justify-content: space-between;
+flex-direction: column;
+padding-top: 10px;
+max-width: 1200px;
+margin: auto;
+}
+
+nav {
+max-height: 50px;
+max-width: 1200px;
+padding-top: 10px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding:15px 15px ;
+border-radius: 20px;
+}
+
+nav ul{
+display: flex;
+list-style:none;
+gap: 32px;
+}
+
+.header-content {
+max-width: 100%;
+max-height: 1000px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap: 16px;
+margin-top: 60px;
+}
+
+.hero-image {
+    max-width: 100%;
+    max-height: 1000px;
+}
+
+.header-content h1{
+font-size: 60px;
+color: var(--primary-dark);
+}
+
+.header content p{
+font-size: 40px;
+color: var(--primary-dark);
+}
+ 
